@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Historial de iPhones — LUX PHONES</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+  <canvas id="particleCanvas"></canvas>
+  <div class="grid-overlay"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">[</span>
+      <span class="logo-text">LUX</span>
+      <span class="logo-bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">INICIO</a></li>
+      <li><a href="index.html#phones" class="nav-link">MODELOS</a></li>
+      <li><a href="index.html#specs" class="nav-link">SPECS</a></li>
+      <li><a href="index.html#comparar" class="nav-link">COMPARAR</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">SISTEMA ACTIVO</span>
+    </div>
+  </nav>
+
+  <section class="page-section">
+    <div class="section-header">
+      <h1 class="section-title">HISTORIAL <span class="accent">DE IPHONES</span></h1>
+      <p class="section-subtitle">Un recorrido por la evolución del iPhone, desde su lanzamiento icónico hasta los modelos más recientes.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-badge">2007</div>
+        <div class="timeline-content">
+          <h2>iPhone Original</h2>
+          <p>Apple revolucionó la telefonía con el primer iPhone, combinando teléfono, iPod y navegador en un solo dispositivo con pantalla táctil.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-badge">2010</div>
+        <div class="timeline-content">
+          <h2>iPhone 4</h2>
+          <p>Presentó diseño de vidrio y acero, pantalla Retina y la icónica cámara frontal para FaceTime.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-badge">2014</div>
+        <div class="timeline-content">
+          <h2>iPhone 6</h2>
+          <p>Amplió el tamaño de pantalla a 4.7" y 5.5", mientras Apple se enfocaba en rendimiento superior y diseño más delgado.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-badge">2017</div>
+        <div class="timeline-content">
+          <h2>iPhone X</h2>
+          <p>Introdujo Face ID, pantalla OLED casi sin bordes y eliminó el botón de inicio, marcando la nueva era del iPhone.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-badge">2020</div>
+        <div class="timeline-content">
+          <h2>iPhone 12</h2>
+          <p>Llevó 5G a la línea iPhone, regresó a bordes planos y agregó Ceramic Shield para mayor resistencia.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-badge">2023</div>
+        <div class="timeline-content">
+          <h2>iPhone 15</h2>
+          <p>Mejoras en fotografía computacional, USB-C y rendimiento de chip A17 Pro dedicado a experiencias de gaming y productividad.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-badge">2025</div>
+        <div class="timeline-content">
+          <h2>iPhone 17</h2>
+          <p>El futuro del iPhone: fotografía avanzada, chips de alto rendimiento y diseño adaptado a la era de conectividad total.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="history-summary">
+      <h2>Impacto global</h2>
+      <p>El iPhone ha transformado cómo usamos la tecnología móvil. Ha definido nuevas tendencias en diseño, fotografía, seguridad biométrica y experiencias de software que hoy son estándar en la industria.</p>
+      <p>Desde su debut, Apple ha llevado la innovación hacia pantallas más brillantes, cámaras más avanzadas, chips más potentes y una integración profunda con servicios y ecosistemas inteligentes.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-bracket">[</span><span class="logo-text">LUX</span><span class="logo-bracket">]</span>
+        </div>
+        <p>El futuro de la comunicación, hoy.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">TW</a>
+          <a href="#" class="social-btn">IG</a>
+          <a href="#" class="social-btn">YT</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>NAVEGACIÓN</h4>
+        <button class="footer-btn" onclick="window.location.href='index.html'">Inicio</button>
+        <button class="footer-btn" onclick="window.location.href='index.html#phones'">Modelos</button>
+        <button class="footer-btn" onclick="window.location.href='index.html#comparar'">Comparar</button>
+        <button class="footer-btn" onclick="window.location.href='index.html#specs'">Specs</button>
+      </div>
+      <div class="footer-links">
+        <h4>SOPORTE</h4>
+        <button class="footer-btn" onclick="window.location.href='garantia.html'">Garantía</button>
+        <button class="footer-btn" onclick="window.location.href='manuales.html'">Manuales</button>
+        <button class="footer-btn" onclick="window.location.href='contacto.html'">Contacto</button>
+      </div>
+      <div class="footer-newsletter">
+        <h4>MANTENTE ACTUALIZADO</h4>
+        <div class="newsletter-form">
+          <input type="email" placeholder="tu@email.com" class="newsletter-input" />
+          <button class="newsletter-btn">→</button>
+        </div>
+        <p class="newsletter-note">Sin spam. Solo tecnología de primer nivel.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 LUX PHONES. TODOS LOS DERECHOS RESERVADOS.</span>
+      <span class="footer-version">v2.5.0 — LUX OS</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

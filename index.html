@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUX PHONES — El Futuro en tus Manos</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+  <canvas id="particleCanvas"></canvas>
+  <div class="grid-overlay"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">[</span>
+      <span class="logo-text">LUX</span>
+      <span class="logo-bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#inicio" class="nav-link">INICIO</a></li>
+      <li><a href="#phones" class="nav-link">MODELOS</a></li>
+      <li><a href="#specs" class="nav-link">SPECS</a></li>
+      <li><a href="#comparar" class="nav-link">COMPARAR</a></li>
+      <li><a href="historial.html" class="nav-link">HISTORIAL</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">SISTEMA ACTIVO</span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-line"></span>
+        <span>NUEVA GENERACIÓN 2025</span>
+        <span class="badge-line"></span>
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line">EL FUTURO</span>
+        <span class="title-line accent">EN TUS MANOS</span>
+      </h1>
+      <p class="hero-subtitle">Tecnología que redefine los límites de lo posible. Explora los dispositivos más avanzados del planeta.</p>
+      <div class="hero-cta">
+        <button class="btn-primary" onclick="document.getElementById('phones').scrollIntoView({behavior:'smooth'})">
+          <span class="btn-text">EXPLORAR MODELOS</span>
+          <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+        <button class="btn-secondary" onclick="document.getElementById('specs').scrollIntoView({behavior:'smooth'})">VER SPECS</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-target="6">0</span><span class="stat-unit">K+</span>
+          <span class="stat-label">REVIEWS</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="98">0</span><span class="stat-unit">%</span>
+          <span class="stat-label">SATISFACCIÓN</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="12">0</span><span class="stat-unit">+</span>
+          <span class="stat-label">MODELOS</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="phone-showcase">
+        <div class="phone-halo"></div>
+        <div class="phone-ring ring-1"></div>
+        <div class="phone-ring ring-2"></div>
+        <div class="phone-ring ring-3"></div>
+        <div class="phone-mockup hero-phone">
+          <div class="phone-body">
+            <div class="phone-screen">
+              <div class="screen-notch"></div>
+              <div class="screen-wallpaper">
+                <div class="wallpaper-grid"></div>
+                <div class="wallpaper-glow"></div>
+              </div>
+              <div class="screen-app-grid">
+                <div class="app-icon" style="--c:#00f5ff">📱</div>
+                <div class="app-icon" style="--c:#ff006a">🎵</div>
+                <div class="app-icon" style="--c:#7b2fff">🌐</div>
+                <div class="app-icon" style="--c:#00ff88">📷</div>
+                <div class="app-icon" style="--c:#ff9500">🗺️</div>
+                <div class="app-icon" style="--c:#00f5ff">⚙️</div>
+              </div>
+              <div class="screen-statusbar">
+                <span>9:41</span>
+                <span>▮▮▮ 5G ⬡</span>
+              </div>
+            </div>
+            <div class="phone-button side-btn-1"></div>
+            <div class="phone-button side-btn-2"></div>
+            <div class="phone-button side-btn-3"></div>
+            <div class="camera-bump">
+              <div class="camera-lens main-lens"></div>
+              <div class="camera-lens wide-lens"></div>
+              <div class="camera-lens tele-lens"></div>
+              <div class="camera-flash-dot"></div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-data-tags">
+          <div class="data-tag tag-1"><span>⚡ 200W CARGA</span></div>
+          <div class="data-tag tag-2"><span>📷 200MP CAM</span></div>
+          <div class="data-tag tag-3"><span>🔋 5000mAh</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker-wrapper">
+    <div class="ticker-track">
+      <span>SNAPDRAGON 8 GEN 4</span><span class="ticker-dot">◆</span>
+      <span>DISPLAY AMOLED 144Hz</span><span class="ticker-dot">◆</span>
+      <span>5G ULTRA WIDEBAND</span><span class="ticker-dot">◆</span>
+      <span>AI PHOTOGRAPHY</span><span class="ticker-dot">◆</span>
+      <span>UNDER-DISPLAY CAMERA</span><span class="ticker-dot">◆</span>
+      <span>SATELLITE CONNECTIVITY</span><span class="ticker-dot">◆</span>
+      <span>SNAPDRAGON 8 GEN 4</span><span class="ticker-dot">◆</span>
+      <span>DISPLAY AMOLED 144Hz</span><span class="ticker-dot">◆</span>
+      <span>5G ULTRA WIDEBAND</span><span class="ticker-dot">◆</span>
+      <span>AI PHOTOGRAPHY</span><span class="ticker-dot">◆</span>
+    </div>
+  </div>
+
+  <!-- PHONES SECTION -->
+  <section class="phones-section" id="phones">
+    <div class="section-header">
+      <div class="section-badge">CATÁLOGO 2025</div>
+      <h2 class="section-title">MODELOS <span class="accent">DESTACADOS</span></h2>
+      <p class="section-subtitle">Selecciona tu próximo nivel de rendimiento</p>
+    </div>
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">TODOS</button>
+      <button class="filter-btn" data-filter="premium">PREMIUM</button>
+      <button class="filter-btn" data-filter="flagship">FLAGSHIP</button>
+      <button class="filter-btn" data-filter="gaming">GAMING</button>
+    </div>
+    <div class="phones-grid" id="phonesGrid"></div>
+  </section>
+
+  <!-- SPECS SECTION -->
+  <section class="specs-section" id="specs">
+    <div class="specs-bg-text">SPECS</div>
+    <div class="section-header">
+      <div class="section-badge">TECNOLOGÍA</div>
+      <h2 class="section-title">ESPECIFICACIONES <span class="accent">TÉCNICAS</span></h2>
+    </div>
+    <div class="specs-container">
+      <div class="specs-visual">
+        <div class="specs-phone-wrap">
+          <div class="phone-mockup specs-phone">
+            <div class="phone-body small-body">
+              <div class="phone-screen">
+                <div class="specs-screen-ui">
+                  <div class="ui-title">BENCHMARK</div>
+                  <div class="ui-chart">
+                    <div class="chart-bar" style="--h:85%;--c:#00f5ff" data-label="CPU"></div>
+                    <div class="chart-bar" style="--h:92%;--c:#7b2fff" data-label="GPU"></div>
+                    <div class="chart-bar" style="--h:78%;--c:#00ff88" data-label="RAM"></div>
+                    <div class="chart-bar" style="--h:95%;--c:#ff006a" data-label="CAM"></div>
+                    <div class="chart-bar" style="--h:70%;--c:#ff9500" data-label="BAT"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="specs-orbiting">
+            <div class="orbit-item orbit-1">⚡</div>
+            <div class="orbit-item orbit-2">🔬</div>
+            <div class="orbit-item orbit-3">📡</div>
+            <div class="orbit-item orbit-4">🎮</div>
+          </div>
+        </div>
+      </div>
+      <div class="specs-list">
+        <div class="spec-item">
+          <div class="spec-icon">🧠</div>
+          <div class="spec-info">
+            <h3>PROCESADOR</h3>
+            <p>Snapdragon 8 Gen 4 — 3.3GHz Octa-core</p>
+            <div class="spec-bar"><div class="spec-fill" style="--w:98%;--c:#00f5ff"></div></div>
+          </div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-icon">🖥️</div>
+          <div class="spec-info">
+            <h3>PANTALLA</h3>
+            <p>6.8" LTPO AMOLED — 144Hz — 2600 nits</p>
+            <div class="spec-bar"><div class="spec-fill" style="--w:95%;--c:#7b2fff"></div></div>
+          </div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-icon">📷</div>
+          <div class="spec-info">
+            <h3>CÁMARA</h3>
+            <p>Sistema triple — 200MP + 50MP + 12MP</p>
+            <div class="spec-bar"><div class="spec-fill" style="--w:92%;--c:#ff006a"></div></div>
+          </div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-icon">🔋</div>
+          <div class="spec-info">
+            <h3>BATERÍA</h3>
+            <p>5000 mAh — Carga 200W — Inalámbrica 50W</p>
+            <div class="spec-bar"><div class="spec-fill" style="--w:88%;--c:#00ff88"></div></div>
+          </div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-icon">📶</div>
+          <div class="spec-info">
+            <h3>CONECTIVIDAD</h3>
+            <p>5G Sub-6GHz + mmWave — Wi-Fi 7 — BT 5.4</p>
+            <div class="spec-bar"><div class="spec-fill" style="--w:100%;--c:#ff9500"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARE SECTION -->
+  <section class="compare-section" id="comparar">
+    <div class="section-header">
+      <div class="section-badge">HERRAMIENTA</div>
+      <h2 class="section-title">COMPARAR <span class="accent">MODELOS</span></h2>
+    </div>
+    <div class="compare-selectors">
+      <div class="compare-slot">
+        <label>DISPOSITIVO A</label>
+        <select id="select1" class="compare-select"><option value="">— Seleccionar —</option></select>
+        <div class="compare-phone-preview" id="preview1"></div>
+      </div>
+      <div class="compare-vs">
+        <div class="vs-ring"></div>
+        <span>VS</span>
+      </div>
+      <div class="compare-slot">
+        <label>DISPOSITIVO B</label>
+        <select id="select2" class="compare-select"><option value="">— Seleccionar —</option></select>
+        <div class="compare-phone-preview" id="preview2"></div>
+      </div>
+    </div>
+    <div class="compare-chart" id="compareChart">
+      <div class="compare-chart-figure">
+        <svg id="compareChartSvg" viewBox="0 0 260 260" aria-label="Gráfico comparativo circular"></svg>
+        <div class="compare-chart-center">
+          <span class="chart-center-title">COMPARACIÓN</span>
+          <span class="chart-score chart-a" id="chartScoreA"></span>
+          <span class="chart-score chart-b" id="chartScoreB"></span>
+        </div>
+      </div>
+      <div class="compare-legend" id="compareLegend"></div>
+    </div>
+  </section>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-bracket">[</span><span class="logo-text">LUX</span><span class="logo-bracket">]</span>
+        </div>
+        <p>El futuro de la comunicación, hoy.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">TW</a>
+          <a href="#" class="social-btn">IG</a>
+          <a href="#" class="social-btn">YT</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>NAVEGACIÓN</h4>
+        <button class="footer-btn" onclick="document.getElementById('inicio').scrollIntoView({behavior:'smooth'})">Inicio</button>
+        <button class="footer-btn" onclick="document.getElementById('phones').scrollIntoView({behavior:'smooth'})">Modelos</button>
+        <button class="footer-btn" onclick="document.getElementById('comparar').scrollIntoView({behavior:'smooth'})">Comparar</button>
+        <button class="footer-btn" onclick="document.getElementById('specs').scrollIntoView({behavior:'smooth'})">Specs</button>
+      </div>
+      <div class="footer-links">
+        <h4>SOPORTE</h4>
+        <button class="footer-btn" onclick="window.location.href='garantia.html'">Garantía</button>
+        <button class="footer-btn" onclick="window.location.href='manuales.html'">Manuales</button>
+        <button class="footer-btn" onclick="window.location.href='contacto.html'">Contacto</button>
+      </div>
+      <div class="footer-newsletter">
+        <h4>MANTENTE ACTUALIZADO</h4>
+        <div class="newsletter-form">
+          <input type="email" placeholder="tu@email.com" class="newsletter-input" />
+          <button class="newsletter-btn">→</button>
+        </div>
+        <p class="newsletter-note">Sin spam. Solo tecnología de primer nivel.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025  LUX PHONES. TODOS LOS DERECHOS RESERVADOS.</span>
+      <span class="footer-version">v2.5.0 — LUX OS</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

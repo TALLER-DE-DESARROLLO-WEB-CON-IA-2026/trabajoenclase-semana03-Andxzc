@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Garantía — NEXUS PHONES</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+  <canvas id="particleCanvas"></canvas>
+  <div class="grid-overlay"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">[</span>
+      <span class="logo-text">NEXUS</span>
+      <span class="logo-bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">INICIO</a></li>
+      <li><a href="index.html#phones" class="nav-link">MODELOS</a></li>
+      <li><a href="index.html#specs" class="nav-link">SPECS</a></li>
+      <li><a href="index.html#comparar" class="nav-link">COMPARAR</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">SISTEMA ACTIVO</span>
+    </div>
+  </nav>
+
+  <!-- PAGE CONTENT -->
+  <section class="page-section">
+    <div class="section-header">
+      <h1 class="section-title">GARANTÍA <span class="accent">NEXUS</span></h1>
+      <p class="section-subtitle">Protección total para tu dispositivo</p>
+    </div>
+    
+    <div class="content-grid">
+      <div class="content-card">
+        <h2>COBERTURA ESTÁNDAR</h2>
+        <p>Todos los dispositivos NEXUS incluyen:</p>
+        <ul class="feature-list">
+          <li>✓ 24 meses de garantía completa</li>
+          <li>✓ Protección contra defectos de fabricación</li>
+          <li>✓ Reparación o reemplazo sin costo</li>
+          <li>✓ Asistencia técnica prioritaria</li>
+          <li>✓ Actualizaciones de software garantizadas</li>
+        </ul>
+      </div>
+
+      <div class="content-card">
+        <h2>GARANTÍA EXTENDIDA</h2>
+        <p>Opcionales para máxima protección:</p>
+        <ul class="feature-list">
+          <li>✓ Protección contra accidentes (caídas, derrames)</li>
+          <li>✓ Cobertura de daño por agua</li>
+          <li>✓ Reemplazo de pantalla con descuento especial</li>
+          <li>✓ Servicio de recogida y devolución</li>
+          <li>✓ Cobertura hasta 5 años</li>
+        </ul>
+      </div>
+
+      <div class="content-card">
+        <h2>BATERÍA</h2>
+        <p>Protección específica para batería:</p>
+        <ul class="feature-list">
+          <li>✓ Garantía de batería hasta 80% de capacidad</li>
+          <li>✓ Reemplazo gratuito en los primeros 24 meses</li>
+          <li>✓ Degradación esperada después de 1000 ciclos</li>
+          <li>✓ Servicio de cambio expreso disponible</li>
+        </ul>
+      </div>
+
+      <div class="content-card">
+        <h2>PROCESO DE RECLAMACIÓN</h2>
+        <p>Pasos simples para tu reclamo:</p>
+        <ol class="feature-list">
+          <li>1. Contacta nuestro equipo de soporte</li>
+          <li>2. Proporciona prueba de compra</li>
+          <li>3. Envía el dispositivo (recogida incluida)</li>
+          <li>4. Recibe reparación o reemplazo</li>
+          <li>5. Entrega en 5-7 días hábiles</li>
+        </ol>
+      </div>
+
+      <div class="content-card">
+        <h2>EXCLUSIONES</h2>
+        <p>La garantía NO cubre:</p>
+        <ul class="feature-list">
+          <li>✗ Daño por mal uso intencional</li>
+          <li>✗ Daños por accidente (sin plan extendido)</li>
+          <li>✗ Modificaciones no autorizadas</li>
+          <li>✗ Desgaste normal del dispositivo</li>
+          <li>✗ Accesorios no originales</li>
+        </ul>
+      </div>
+
+      <div class="content-card">
+        <h2>CONTACTO GARANTÍA</h2>
+        <p>Para consultas sobre tu garantía:</p>
+        <ul class="feature-list">
+          <li>📞 +1-800-NEXUS-99</li>
+          <li>📧 soporte@nexus.phone</li>
+          <li>🌐 www.nexus.phone/garantia</li>
+          <li>⏰ 24/7 disponible</li>
+          <li>🛠️ Chat en vivo con especialistas</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-bracket">[</span><span class="logo-text">NEXUS</span><span class="logo-bracket">]</span>
+        </div>
+        <p>El futuro de la comunicación, hoy.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">TW</a>
+          <a href="#" class="social-btn">IG</a>
+          <a href="#" class="social-btn">YT</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>NAVEGACIÓN</h4>
+        <button class="footer-btn" onclick="window.location.href='index.html'">Inicio</button>
+        <button class="footer-btn" onclick="window.location.href='index.html#phones'">Modelos</button>
+        <button class="footer-btn" onclick="window.location.href='index.html#comparar'">Comparar</button>
+        <button class="footer-btn" onclick="window.location.href='index.html#specs'">Specs</button>
+      </div>
+      <div class="footer-links">
+        <h4>SOPORTE</h4>
+        <button class="footer-btn" onclick="window.location.href='garantia.html'">Garantía</button>
+        <button class="footer-btn" onclick="window.location.href='manuales.html'">Manuales</button>
+        <button class="footer-btn" onclick="window.location.href='contacto.html'">Contacto</button>
+      </div>
+      <div class="footer-newsletter">
+        <h4>MANTENTE ACTUALIZADO</h4>
+        <div class="newsletter-form">
+          <input type="email" placeholder="tu@email.com" class="newsletter-input" />
+          <button class="newsletter-btn">→</button>
+        </div>
+        <p class="newsletter-note">Sin spam. Solo tecnología de primer nivel.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 NEXUS PHONES. TODOS LOS DERECHOS RESERVADOS.</span>
+      <span class="footer-version">v2.5.0 — NEXUS OS</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

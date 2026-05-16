@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manuales — NEXUS PHONES</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+  <canvas id="particleCanvas"></canvas>
+  <div class="grid-overlay"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">[</span>
+      <span class="logo-text">NEXUS</span>
+      <span class="logo-bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">INICIO</a></li>
+      <li><a href="index.html#phones" class="nav-link">MODELOS</a></li>
+      <li><a href="index.html#specs" class="nav-link">SPECS</a></li>
+      <li><a href="index.html#comparar" class="nav-link">COMPARAR</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">SISTEMA ACTIVO</span>
+    </div>
+  </nav>
+
+  <!-- PAGE CONTENT -->
+  <section class="page-section">
+    <div class="section-header">
+      <h1 class="section-title">MANUALES <span class="accent">Y GUÍAS</span></h1>
+      <p class="section-subtitle">Aprende a dominar tu dispositivo NEXUS</p>
+    </div>
+    
+    <div class="content-grid">
+      <div class="content-card">
+        <h2>GUÍA DE INICIO RÁPIDO</h2>
+        <p>Primeros pasos con tu nuevo NEXUS:</p>
+        <ul class="feature-list">
+          <li>✓ Desempaque y contenido de la caja</li>
+          <li>✓ Encendido inicial del dispositivo</li>
+          <li>✓ Configuración de cuenta NEXUS</li>
+          <li>✓ Conexión a redes Wi-Fi</li>
+          <li>✓ Restauración de datos desde la nube</li>
+        </ul>
+        <button class="download-btn" onclick="alert('Descargando PDF...')">📥 DESCARGAR PDF</button>
+      </div>
+
+      <div class="content-card">
+        <h2>FOTOGRAFÍA AVANZADA</h2>
+        <p>Domina el sistema de cámaras:</p>
+        <ul class="feature-list">
+          <li>✓ Modos de disparo disponibles</li>
+          <li>✓ Configuración manual (ISO, apertura)</li>
+          <li>✓ Modo nocturno 2.0</li>
+          <li>✓ Grabación en 8K</li>
+          <li>✓ Edición integrada de fotos</li>
+        </ul>
+        <button class="download-btn" onclick="alert('Descargando PDF...')">📥 DESCARGAR PDF</button>
+      </div>
+
+      <div class="content-card">
+        <h2>BATERÍA Y CARGA</h2>
+        <p>Optimiza la vida útil de la batería:</p>
+        <ul class="feature-list">
+          <li>✓ Modos de ahorro de energía</li>
+          <li>✓ Carga ultrarrápida 200W</li>
+          <li>✓ Carga inalámbrica 50W</li>
+          <li>✓ Monitoreo de salud de batería</li>
+          <li>✓ Ciclos de carga recomendados</li>
+        </ul>
+        <button class="download-btn" onclick="alert('Descargando PDF...')">📥 DESCARGAR PDF</button>
+      </div>
+
+      <div class="content-card">
+        <h2>SEGURIDAD Y PRIVACIDAD</h2>
+        <p>Protege tu información personal:</p>
+        <ul class="feature-list">
+          <li>✓ Desbloqueo biométrico avanzado</li>
+          <li>✓ Cifrado de extremo a extremo</li>
+          <li>✓ Aplicaciones de seguridad</li>
+          <li>✓ Control de privacidad de datos</li>
+          <li>✓ Autenticación de dos factores</li>
+        </ul>
+        <button class="download-btn" onclick="alert('Descargando PDF...')">📥 DESCARGAR PDF</button>
+      </div>
+
+      <div class="content-card">
+        <h2>CONECTIVIDAD 5G</h2>
+        <p>Aprovecha la velocidad del futuro:</p>
+        <ul class="feature-list">
+          <li>✓ Activación de 5G Sub-6GHz</li>
+          <li>✓ Conexión mmWave ultrarrápida</li>
+          <li>✓ Wi-Fi 7 configuración</li>
+          <li>✓ Bluetooth 5.4 emparejamiento</li>
+          <li>✓ Conectividad satelital</li>
+        </ul>
+        <button class="download-btn" onclick="alert('Descargando PDF...')">📥 DESCARGAR PDF</button>
+      </div>
+
+      <div class="content-card">
+        <h2>SOLUCIÓN DE PROBLEMAS</h2>
+        <p>Resuelve inconvenientes comunes:</p>
+        <ul class="feature-list">
+          <li>✓ El dispositivo no enciende</li>
+          <li>✓ Problemas de conectividad</li>
+          <li>✓ La batería se agota rápido</li>
+          <li>✓ Caída de aplicaciones</li>
+          <li>✓ Restauración de fábrica</li>
+        </ul>
+        <button class="download-btn" onclick="alert('Descargando PDF...')">📥 DESCARGAR PDF</button>
+      </div>
+
+      <div class="content-card">
+        <h2>VÍDEOS TUTORIALES</h2>
+        <p>Aprende con tutoriales en video:</p>
+        <ul class="feature-list">
+          <li>▶ Configuración inicial paso a paso</li>
+          <li>▶ Trucos y consejos de productividad</li>
+          <li>▶ Gaming optimizado para NEXUS</li>
+          <li>▶ Transmisión en vivo profesional</li>
+          <li>▶ Mantenimiento y cuidado del dispositivo</li>
+        </ul>
+        <button class="download-btn" onclick="window.location.href='https://youtube.com'">▶ VER CANAL</button>
+      </div>
+
+      <div class="content-card">
+        <h2>ESPECIFICACIONES TÉCNICAS</h2>
+        <p>Detalles completos del hardware:</p>
+        <ul class="feature-list">
+          <li>✓ Procesador Snapdragon 8 Gen 4</li>
+          <li>✓ Pantalla LTPO AMOLED 144Hz</li>
+          <li>✓ Sistema de cámaras 200MP</li>
+          <li>✓ Batería 5000mAh</li>
+          <li>✓ Almacenamiento hasta 1TB</li>
+        </ul>
+        <button class="download-btn" onclick="alert('Descargando PDF...')">📥 DESCARGAR PDF</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-bracket">[</span><span class="logo-text">NEXUS</span><span class="logo-bracket">]</span>
+        </div>
+        <p>El futuro de la comunicación, hoy.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">TW</a>
+          <a href="#" class="social-btn">IG</a>
+          <a href="#" class="social-btn">YT</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>NAVEGACIÓN</h4>
+        <button class="footer-btn" onclick="window.location.href='index.html'">Inicio</button>
+        <button class="footer-btn" onclick="window.location.href='index.html#phones'">Modelos</button>
+        <button class="footer-btn" onclick="window.location.href='index.html#comparar'">Comparar</button>
+        <button class="footer-btn" onclick="window.location.href='index.html#specs'">Specs</button>
+      </div>
+      <div class="footer-links">
+        <h4>SOPORTE</h4>
+        <button class="footer-btn" onclick="window.location.href='garantia.html'">Garantía</button>
+        <button class="footer-btn" onclick="window.location.href='manuales.html'">Manuales</button>
+        <button class="footer-btn" onclick="window.location.href='contacto.html'">Contacto</button>
+      </div>
+      <div class="footer-newsletter">
+        <h4>MANTENTE ACTUALIZADO</h4>
+        <div class="newsletter-form">
+          <input type="email" placeholder="tu@email.com" class="newsletter-input" />
+          <button class="newsletter-btn">→</button>
+        </div>
+        <p class="newsletter-note">Sin spam. Solo tecnología de primer nivel.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 NEXUS PHONES. TODOS LOS DERECHOS RESERVADOS.</span>
+      <span class="footer-version">v2.5.0 — NEXUS OS</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
